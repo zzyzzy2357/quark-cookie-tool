@@ -20,13 +20,13 @@ Gopeed 的夸克插件要有登录 Cookie 才能下载网盘里的文件。官�
 
 ## 下载
 
-前往 [Releases](../../releases/latest) 下载 **`夸克Cookie.exe`**。
+前往 [Releases](../../releases/latest) 下载 **`QuarkCookie.exe`**（就是本工具，改名随意）。
 
 单文件约 1 MB，**免安装、免运行库**，放到哪都能跑。
 
 ## 使用
 
-1. 双击 `夸克Cookie.exe`
+1. 双击 `QuarkCookie.exe`
 2. 窗口里会出现夸克登录卡片，用手机夸克 APP 扫码
    - 也可以点「手机登录」用短信验证码，或「微信登录」
 3. 登录成功后自动识别，界面切到结果页，Cookie **已经复制到剪贴板**
